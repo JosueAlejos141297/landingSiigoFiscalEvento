@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Siigo Fiscal Summit 2025 | Presencial • NH Collection Reforma</title>
+<meta name="description" content="Anticípate a 2026. Summit presencial con contador experto, demo de Siigo Fiscal, desayuno gratis y beneficios sorpresa. 26 de noviembre • 9:00 a.m. • NH Collection Mexico City Reforma.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1F45; --navy-2:#0F2F6B; --blue:#1A73E8; --blue-2:#4C8DF2;
+  --ice:#F6F9FF; --glass:rgba(255,255,255,.08); --stroke:rgba(255,255,255,.18);
+  --ink:#0f172a; --ink-2:#334155; --ok:#10B981;
+}
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#061638 0%,#0A1B3C 45%,#0D244F 100%);
+}
+a{text-decoration:none;color:var(--blue)}
+
+/* Container */
+.container{max-width:1200px;margin:auto;padding:0 20px}
+
+/* Topbar */
+.topbar{position:sticky;top:0;z-index:60;backdrop-filter:blur(8px);background:rgba(5,15,35,.6);border-bottom:1px solid var(--stroke)}
+.topbar .inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;color:#E6EEFF}
+.badges{display:flex;gap:8px;flex-wrap:wrap}
+.badge{border:1px solid var(--stroke);background:var(--glass);padding:.4rem .7rem;border-radius:999px;font-weight:600}
+
+/* HERO limpio (sin diagonal azul) */
+.hero{
+  position:relative;
+  overflow:hidden;
+  color:#E9F2FF;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  height:100%;
+  background:radial-gradient(
+    1200px 600px at 10% 0%,
+    #17439A 0%,
+    #0B2F83 40%,
+    #08245F 70%,
+    transparent 100%
+  );
+}
+/* OJO: Eliminamos completamente .hero::after del diseño original */
+
+/* Contenido del hero */
+.hero-wrap{
+  position:relative;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:36px;
+  align-items:center;
+  padding:90px 0 56px;
+}
+.h-kicker{
+  display:inline-flex;gap:10px;align-items:center;
+  background:var(--glass);border:1px solid var(--stroke);
+  padding:8px 12px;border-radius:999px;font-weight:700
+}
+h1{
+  font-weight:800;font-size:clamp(2rem,3.5vw,3.4rem);
+  line-height:1.08;margin:.6rem 0
+}
+.lead{opacity:.92;font-size:clamp(.98rem,1.2vw,1.1rem);max-width:58ch}
+.kpis{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.kpi{background:var(--glass);border:1px solid var(--stroke);padding:.55rem .85rem;border-radius:12px}
+
+/* Countdown circular */
+.circles{display:flex;gap:16px;flex-wrap:wrap;margin-top:14px}
+.circle{
+  --size:96px;width:var(--size);height:var(--size);border-radius:50%;
+  display:grid;place-items:center;
+  background:conic-gradient(var(--blue) 0deg,var(--blue) var(--deg,20deg),rgba(255,255,255,.18) var(--deg,20deg));
+  position:relative;border:2px solid var(--stroke)
+}
+.circle::after{content:"";position:absolute;inset:6px;border-radius:50%;background:rgba(6,15,35,.6);border:1px solid var(--stroke)}
+.circle strong{position:relative;font-size:1.35rem;color:#fff}
+.circle span{position:absolute;bottom:8px;font-size:.75rem;color:#DDE7FF}
+
+/* Glass Card */
+.card-glass{background:var(--glass);border:1px solid var(--stroke);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.25);padding:22px}
+
+/* Venue block */
+.venue{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}
+.venue .left{display:flex;flex-direction:column;gap:12px}
+.venue .left .addr{line-height:1.7;color:#E6EEFF}
+.venue .left .btn{
+  display:inline-flex;align-items:center;gap:8px;background:#fff;
+  border:2px solid var(--blue);color:var(--blue);
+  padding:10px 14px;border-radius:12px;font-weight:700
+}
+.venue .left .benefit{
+  display:flex;gap:10px;align-items:flex-start;
+  background:rgba(255,255,255,.08);border:1px solid var(--stroke);
+  border-radius:12px;padding:12px;color:#EAF2FF
+}
+.venue .map{background:linear-gradient(135deg,#dfe9ff,#f6f9ff);border-radius:14px;overflow:hidden}
+.venue .map iframe{width:100%;height:100%;min-height:260px;border:0}
+
+/* Main sections (light cards sobre fondo oscuro) */
+.section{background:#F7FAFF;padding:44px 0}
+.section h2{margin:0 0 10px;color:var(--navy-2)}
+.card{background:#fff;border:1px solid #E7EEFF;border-radius:16px;box-shadow:0 10px 26px rgba(2,16,48,.08);padding:22px}
+
+/* Timeline */
+.timeline{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--blue)}
+.step h4{margin:.1rem 0 .2rem;color:#0B2F83}
+.step p{margin:0;color:var(--ink-2)}
+
+/* Right sticky form */
+.aside{position:relative}
+.sticky{position:sticky;top:16px}
+
+/* Form */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-grid .full{grid-column:1/-1}
+label span{display:block;font-weight:600;margin-bottom:6px;color:#22314d}
+input[type=text],input[type=email],input[type=tel],select{
+  width:100%;padding:12px 14px;border:1.6px solid #C9D6FF;border-radius:12px;background:#fff;font-size:1rem;
+  transition:border .2s,box-shadow .2s;appearance:none
+}
+input:focus,select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(26,115,232,.14)}
+select{
+  background:url('data:image/svg+xml;utf8,<svg fill="%231A73E8" height="18" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>')
+  no-repeat right 12px center/12px auto;background-color:#fff
+}
+.btn-primary{background:linear-gradient(90deg,var(--blue),var(--blue-2));color:#fff;border:none;border-radius:12px;padding:14px 18px;font-weight:800}
+.helper{font-size:.85rem;color:#64748b;margin-top:8px}
+
+/* Why section (icon cards) */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.icon-card{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:start;border:1px solid #E7EEFF;border-radius:14px;background:#fff;padding:16px}
+.icon{width:42px;height:42px;border-radius:10px;display:grid;place-items:center;background:#EAF2FF;color:#0D47A1;font-weight:800}
+
+/* Footer */
+.footer{background:#081B3D;color:#C9D8FF;padding:18px 0;text-align:center;border-top:1px solid rgba(255,255,255,.1)}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero-wrap{grid-template-columns:1fr;padding:72px 0 44px}
+  .venue{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="inner container">
+    <div class="badges">
+      <span class="badge">📅 26 Nov • 9:00 a.m.</span>
+      <span class="badge">📍 NH Collection Mexico City Reforma</span>
+      <span class="badge">🥐 Desayuno gratis</span>
+      <span class="badge">🎟️ Presencial</span>
+    </div>
+    <a href="#registro" class="btn-primary" style="padding:10px 14px;border-radius:10px;">Reservar</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-wrap">
+    <div>
+      <span class="h-kicker">Summit Premium • Presencial</span>
+      <h1>Siigo Fiscal Summit 2025</h1>
+      <p class="lead">Un <strong>contador experto</strong> te mostrará las novedades fiscales que vienen para <strong>2026</strong> y cómo <strong>Siigo Fiscal</strong> simplifica la validación, conciliación de IVA y el control con visores del SAT.</p>
+      <div class="kpis">
+        <div class="kpi">⏱️ 9:00 a.m. Registro + desayuno</div>
+        <div class="kpi">🎯 Demo práctica + Q&A</div>
+        <div class="kpi">🏆 Prioridad de lanzamiento</div>
+      </div>
+      <!-- Countdown -->
+      <div class="circles" id="circles">
+        <div class="circle"><strong id="d">--</strong><span>Días</span></div>
+        <div class="circle"><strong id="h">--</strong><span>Horas</span></div>
+        <div class="circle"><strong id="m">--</strong><span>Min</span></div>
+        <div class="circle"><strong id="s">--</strong><span>Seg</span></div>
+      </div>
+    </div>
+
+    <!-- Glass Venue -->
+    <div class="card-glass">
+      <div class="venue">
+        <div class="left">
+          <h3 style="color:#EAF2FF;margin:0">🛎️ Sede</h3>
+          <div class="addr">
+            Hotel NH Collection Mexico City Reforma<br>
+            Liverpool 155, Juárez, 06600, Ciudad de México
+          </div>
+          <a class="btn" href="https://maps.app.goo.gl/2qWmQxV3a3n1oP6H7" target="_blank">Ver en Google Maps</a>
+          <div class="benefit"><span>🥐</span> Desayuno gratis + <strong>beneficios sorpresa</strong> exclusivos en la sede.</div>
+        </div>
+        <div class="map">
+          <iframe title="Mapa NH Collection Reforma" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=NH+Collection+Mexico+City+Reforma&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDA + FORM -->
+<section class="section">
+  <div class="container" style="display:grid;grid-template-columns:1.1fr .9fr;gap:22px">
+    <div class="card">
+      <h2>Agenda & Valor</h2>
+      <p class="lead" style="color:var(--ink-2)">Horario general: <strong>8:30 a.m.</strong> registro • <strong>9:00 a.m.</strong> inicio.</p>
+      <div class="timeline">
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>Novedades fiscales 2026</h4>
+            <p>Visores SAT, IVA acreditable, CFDI 4.0 y cambios de fiscalización para cerrar 2025 blindado.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>Siigo Fiscal en acción</h4>
+            <p>Descarga masiva de CFDIs, validación automática, conciliación con el mismo algoritmo del SAT.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>Prevención de riesgos</h4>
+            <p>Monitoreo EFOS, alertas y reportes inteligentes para auditoría y decisiones rápidas.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="dot"></div>
+          <div>
+            <h4>Checklist 2026</h4>
+            <p>Pasos prácticos para iniciar el próximo año con cumplimiento y eficiencia operativa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <aside class="aside">
+      <div class="card sticky" id="registro">
+        <h3 style="margin:0 0 8px;color:var(--navy-2)">Reserva tu asiento</h3>
+        <form onsubmit="event.preventDefault(); window.open('https://wa.link/qx70vs','_blank');">
+          <div class="form-grid">
+            <label class="full"><span>Nombre completo</span><input type="text" required placeholder="Ej. Ana Gómez"></label>
+            <label><span>Correo electrónico</span><input type="email" required placeholder="ej. ana@empresa.com"></label>
+            <label><span>Teléfono</span><input type="tel" required placeholder="55 1234 5678"></label>
+            <label class="full"><span>Empresa</span><input type="text" placeholder="Mi Empresa S.A. de C.V."></label>
+            <label class="full"><span>Puesto</span>
+              <select required>
+                <option value="">Selecciona una opción</option>
+                <option>Contador(a)</option>
+                <option>Dueño / Socio</option>
+                <option>Administrador(a)</option>
+                <option>Estudiante</option>
+                <option>Área de TI / Sistemas</option>
+                <option>Otro</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn-primary" type="submit" style="width:100%;margin-top:12px">Reservar</button>
+          <div class="helper">Cupo limitado. Confirmación por WhatsApp y correo.</div>
+        </form>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <h2>¿Por qué asistir con GIMEX?</h2>
+    <div class="grid-3">
+      <div class="icon-card"><div class="icon">★</div><div><h4 style="margin:.1rem 0">Black Partner Aspel</h4><p>Implementación y soporte con estándares enterprise y acceso prioritario a novedades.</p></div></div>
+      <div class="icon-card"><div class="icon">⚙️</div><div><h4 style="margin:.1rem 0">Demo práctica</h4><p>Resolvemos casos reales de validación 4.0, conciliación de IVA y discrepancias.</p></div></div>
+      <div class="icon-card"><div class="icon">🚀</div><div><h4 style="margin:.1rem 0">Prioridad de lanzamiento</h4><p>Beneficios exclusivos para asistentes y agenda preferente con nuestro equipo.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  © <span id="y"></span> Consultoría GIMEX S.A. de C.V. • Distribuidor Black Partner Aspel
+</footer>
+
+<script>
+(function(){
+  // Countdown (con porcentaje para los círculos)
+  const target = new Date('2025-11-26T09:00:00-06:00').getTime();
+  function tick(){
+    const now = Date.now();
+    let diff = Math.max(0, target - now);
+
+    const d = Math.floor(diff/(1000*60*60*24)); diff%=(1000*60*60*24);
+    const h = Math.floor(diff/(1000*60*60));     diff%=(1000*60*60);
+    const m = Math.floor(diff/(1000*60));        diff%=(1000*60);
+    const s = Math.floor(diff/1000);
+
+    const ids = ['d','h','m','s'];
+    const vals = [d,h,m,s];
+    ids.forEach((id,i)=>{ const el = document.getElementById(id); if(el){ el.textContent = String(vals[i]).padStart(2,'0'); }});
+
+    // Ángulo (progreso) para cada círculo respecto a su rango
+    const max=[365,24,60,60];
+    document.querySelectorAll('.circle').forEach((c,idx)=>{
+      const pct = 360 * (1 - (vals[idx]/max[idx]));
+      c.style.setProperty('--deg', pct+'deg');
+    });
+
+    const y = document.getElementById('y');
+    if(y) y.textContent = new Date().getFullYear();
+  }
+  tick(); setInterval(tick,1000);
+})();
+</script>
+
+<!-- JSON-LD Event -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BusinessEvent",
+  "name":"Siigo Fiscal Summit 2025",
+  "startDate":"2025-11-26T09:00:00-06:00",
+  "eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode",
+  "eventStatus":"https://schema.org/EventScheduled",
+  "location":{
+    "@type":"Place",
+    "name":"NH Collection Mexico City Reforma",
+    "address":{"@type":"PostalAddress","streetAddress":"Liverpool 155, Juárez","addressLocality":"Ciudad de México","postalCode":"06600","addressRegion":"CDMX","addressCountry":"MX"}
+  },
+  "image":["https://consultoriagimex.com.mx/wp-content/uploads/siigo-fiscal-summit.jpg"],
+  "description":"Summit presencial con contador experto, demo de Siigo Fiscal, desayuno gratis y beneficios sorpresa.",
+  "organizer":{"@type":"Organization","name":"Consultoría GIMEX S.A. de C.V.","url":"https://consultoriagimex.com.mx"},
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"MXN","availability":"https://schema.org/InStock"}
+}
+</script>
+</body>
+</html>
